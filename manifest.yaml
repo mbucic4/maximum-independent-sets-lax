@@ -1,0 +1,57 @@
+specVersion: "1"
+id: lax-490680
+leanVersion: "v4.33.0"
+mathlibVersion: "db584cd6d46c92f209a44c0f1c829460d327499d"
+title: "A counterexample to the Bollobás–Erdős–Tuza conjecture on maximum independent sets"
+authors:
+  - name: Matija Bucić
+bibEntries:
+  - |
+    @incollection{Erdos1994,
+      author = {Erdős, Paul},
+      title = {Problems and results on set systems and hypergraphs},
+      booktitle = {Extremal Problems for Finite Sets},
+      series = {Bolyai Society Mathematical Studies},
+      volume = {3},
+      pages = {217--227},
+      publisher = {János Bolyai Mathematical Society},
+      year = {1994}
+    }
+  - |
+    @book{ChungGraham1998,
+      author = {Chung, Fan R. K. and Graham, Ronald L.},
+      title = {Erdős on Graphs. His Legacy of Unsolved Problems},
+      publisher = {A K Peters},
+      year = {1998}
+    }
+  - |
+    @misc{Alon2021,
+      author = {Alon, Noga},
+      title = {Hitting all maximum independent sets},
+      year = {2021},
+      eprint = {2103.05998},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2103.05998},
+      note = {Conjecture 1.2}
+    }
+  - |
+    @article{Hajnal1965,
+      author = {Hajnal, András},
+      title = {A theorem on k-saturated graphs},
+      journal = {Canadian Journal of Mathematics},
+      volume = {17},
+      pages = {720--724},
+      year = {1965}
+    }
+  - |
+    @misc{DavisTransversals,
+      author = {Davis, Cinna},
+      title = {Large transversals at every independence ratio below one half},
+      url = {https://itsdavis.com/solved-conjectures/results/bollobas-erdos-tuza-maximum-sets/logarithms/}
+    }
+  - |
+    @misc{DavisMaximal,
+      author = {Davis, Cinna},
+      title = {Linear transversals for graphs with no small maximal independent set},
+      url = {https://itsdavis.com/solved-conjectures/results/erdos-611-clique-transversals/linear-transversals/}
+    }
