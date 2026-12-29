@@ -2,7 +2,8 @@ specVersion: "1"
 id: lax-490680
 leanVersion: "v4.33.0"
 mathlibVersion: "db584cd6d46c92f209a44c0f1c829460d327499d"
-title: "A counterexample to the Bollobás–Erdős–Tuza conjecture on maximum independent sets"
+title: "A counterexample to the Bollobás–Erdős–Tuza conjecture on maximum
+  independent sets"
 authors:
   - name: Matija Bucić
 bibEntries:
@@ -55,3 +56,6 @@ bibEntries:
       title = {Linear transversals for graphs with no small maximal independent set},
       url = {https://itsdavis.com/solved-conjectures/results/erdos-611-clique-transversals/linear-transversals/}
     }
+issue:
+  repositoryId: 1320232165
+  number: 279
